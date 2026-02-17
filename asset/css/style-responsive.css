@@ -1,0 +1,74 @@
+.header .judul {
+    width: 40%;
+}
+
+.header h1 {
+    font-size: 2em;
+}
+
+.side-profil {
+    float: none;
+}
+
+body > hr {
+    width: 80%;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+@media screen and (max-width: 1024px) {
+    body {
+        display: grid;
+        grid-template-areas:
+        'header'
+        'garis'
+        'side'
+        'main'
+        'kembali';
+        gap: 10px;
+    }
+
+    .header .judul {
+        width: 40%;
+        
+    }
+
+    .header h1 {
+        font-size: 1.5em;
+    }
+    
+    .menu-navigasi {
+        font-size: 0.7em;
+    }
+
+    .side-profil table {
+        margin-left: 10%;
+        width: 80%;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .header .judul {
+        width: 100%;
+        text-align: center;        
+    }
+
+    .menu-navigasi {
+        flex-wrap: wrap;
+        flex-direction: column;
+        text-align: center;
+        width: 80%;
+        margin: 10%;
+    }
+
+    .header h1 {
+        font-size: 2em;
+    }
+    
+    .menu-navigasi {
+        font-size: 1em;
+    }
+}

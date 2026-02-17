@@ -1,0 +1,56 @@
+.header {
+	grid-area: header;
+}
+
+.side-profil {
+	grid-area: side;
+}
+
+.main-content {
+	grid-area: main;
+}
+
+body > hr {
+	grid-area: garis;
+	width: 1200px;
+}
+
+body > p {
+	grid-area: kembali;
+}
+
+body {
+	display: grid;
+	grid-template-areas:
+	'header header header'
+	'garis garis garis'
+	'side main main'
+	'side kembali kembali';
+	gap: 10px;
+}
+
+.header h1, .menu-navigasi > a {
+	float: none;
+}
+
+.header {
+	display: flex;
+	flex-wrap: wrap;	
+	justify-content: space-between;
+}
+
+.header .judul {
+	width: 900px;
+}
+
+.menu-navigasi {
+	display: flex;
+	flex-wrap: nowrap;
+	justify-content: end;
+	gap: 5px;
+}
+
+
+
+
+

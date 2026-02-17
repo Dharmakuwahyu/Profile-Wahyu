@@ -1,0 +1,74 @@
+.header h1 {
+	font-size:30px;
+	margin: 0px;
+	float: left;
+}
+
+.menu-navigasi {
+	font-size: 20px;
+}
+
+.menu-navigasi > a {
+	float: right;
+	border-width: 2px;
+	border-color: black;
+	border-style: solid;
+	padding: 10px;
+}
+
+.menu-navigasi a {
+	text-decoration: none;
+	color: black;
+}
+
+.menu-navigasi a:hover {
+	background-color: grey;
+	cursor: pointer;
+}
+
+.clear-float {
+	clear: both;
+}
+
+hr {
+	border-bottom-width: 2px;
+	border-bottom-color: black;
+	border-bottom-style: solid;
+}
+
+.main-content > h2 {
+	border-bottom-width: 1px;
+	border-bottom-color: blue;
+	border-bottom-style: solid;
+}
+
+.side-profil {
+	float: right;
+	background-color: white;
+	text-align: center;
+	border-width: 1px;
+	border-color: blue;
+	border-style: solid;
+	margin-top:10px; 
+	padding: 10px; 
+}
+
+.side-profil table {
+	text-align: left;
+}
+
+.side-profil h2 {
+	padding: 5px;
+	background-color: pink;
+}
+
+#nama-profil {
+	text-decoration: none;
+}
+
+.side-profil table, .side-profil td {
+	border: none;
+	border-bottom: 2px solid #5959567a; 
+}
+
+
